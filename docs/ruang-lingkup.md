@@ -9,3 +9,6 @@
 ## Luar Lingkup
 - Pengantaran makanan
 - Integrasi payment gateway
+ 
+## Alasan Pengecualian
+Pengantaran makanan belum dikerjakan karena membutuhkan kurir dan pelacakan lokasi, sedangkan rilis pertama berfokus pada pengambilan di kantin.
